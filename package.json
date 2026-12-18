@@ -3,16 +3,16 @@
   "version": "1.0.0",
   "description": "Basic integration between Data Management API & Box",
   "dependencies": {
-    "body-parser": "*",
-    "bootstrap": "*",
+    "body-parser": "^1.20.9",
+    "bootstrap": "^3.4.1",
     "box-node-sdk": "*",
     "cookie-parser": "*",
-    "express": "*",
+    "express": "^4.22.3",
     "express-session": "*",
     "forge-apis": "*",
-    "jquery": "*",
+    "jquery": "^3.7.1",
     "jstree": "*",
-    "moment": "*",
+    "moment": "^2.30.1",
     "request": "*"
   },
   "repository": {
